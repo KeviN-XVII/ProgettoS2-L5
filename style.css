@@ -1,0 +1,122 @@
+/* Style body  */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #e9edee;
+}
+span a {
+  text-decoration: none;
+  color: #0091aa;
+  font-size: 17px;
+  padding-left: 10px;
+}
+/* Style header */
+header {
+  display: inline-block;
+  width: 100%;
+  background-color: #222f3f;
+  img {
+    align-items: left;
+    width: 120px;
+    margin: 6px;
+    padding-left: 30px;
+  }
+}
+/* Style navigation */
+ul a {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.863);
+}
+ul a:hover {
+  color: white;
+}
+/* style nav */
+nav {
+  background-color: #364759;
+}
+nav ul li {
+  display: inline-block;
+  margin: 5px;
+}
+/* Style Main distance */
+main {
+  margin: 30px;
+}
+/* style shop all orange gift card */
+.shopall {
+  background-color: #f56600;
+  color: white;
+  text-align: center;
+  margin: 35px 0;
+  padding: 10px;
+}
+#shop-all a {
+  text-decoration: none;
+  color: white;
+}
+/* style holiday gift guides */
+.holiday {
+  background-image: url("./Amazon Page/assets/images/bg-image.png");
+  background-size: contain;
+  color: white;
+  text-align: center;
+  padding: 80px 0;
+  margin: 30px 0;
+}
+.holiday h3 {
+  font-size: 30px;
+}
+/* cards */
+.containerfind {
+  text-align: center;
+  background-color: white;
+  margin: 50px 0;
+}
+.containerfind h4 {
+  text-align: left;
+  font-size: 20px;
+  padding-top: 30px;
+  margin-left: 50px;
+}
+.cards {
+  display: inline-block;
+  margin: 20px 35px;
+}
+.cards img {
+  text-align: center;
+  object-fit: cover;
+  border-radius: 20px;
+  width: 380px;
+  height: 450px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+/* image play & sound */
+.containerplay {
+  text-align: center;
+  font-size: 20px;
+  margin: 50px 0;
+}
+.containerplay img {
+  object-fit: cover;
+  width: 100%;
+}
+/* footer */
+footer {
+  background-color: #222f3f;
+  color: white;
+  text-align: center;
+  padding: 0px 0;
+  img {
+    width: 150px;
+    margin: 30px 0 50px 0;
+  }
+}
+.backtotop {
+  background-color: #364759;
+  padding: 10px 0;
+}
+.backtotop a {
+  color: rgba(255, 255, 255, 0.863);
+}
+.backtotop a:hover {
+  color: white;
+}
